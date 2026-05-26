@@ -1,0 +1,31 @@
+# Python virtual environments & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+
+# Output reports and test data
+datos_entrada/*
+!datos_entrada/.gitkeep
+datos_salida/*
+!datos_salida/.gitkeep
+
+# IDEs & System files
+.vscode/
+.idea/
+.project
+.settings/
+Thumbs.db
+Desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
